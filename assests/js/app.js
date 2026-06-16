@@ -41,6 +41,9 @@ function fetchproducts(){
             productArr = JSON.parse(xhr.response)
             cl(productArr)
             createnewcards(productArr.reverse())
+            $(function () {
+                $('[data-toggle="tooltip"]').tooltip()
+            })
         }
 
         spinner.classList.add('d-none')
@@ -71,7 +74,7 @@ function createnewcards(arr){
 					<div class="card h-100">
 						<div class="card-header bg-warning text-primary">
 							<div class="row d-flex justify-content-between align-items-center">
-								<div class="col-md-8">
+								<div class="col-md-8 data-toggle="tooltip" data-placement="top" title="${ele.title}"">
 									<h2>${ele.title}</h2>
 								</div>
 								<div class="col-md-3 offset-md-1">
@@ -150,6 +153,9 @@ function onsubmithandl(ele){
             let res = JSON.parse(xhr.response)
 
             createnewcard(newProduct,res)
+            $(function () {
+                $('[data-toggle="tooltip"]').tooltip()
+            })
 
             snackbar(`The New Product with id ${res.id} is Added Successfully!!`,'success')
 
@@ -171,7 +177,7 @@ function createnewcard(newProduct,res){
     div.innerHTML =`<div class="card h-100">
 						<div class="card-header bg-warning text-primary">
 							<div class="row d-flex justify-content-between align-items-center">
-								<div class="col-md-8">
+								<div class="col-md-8 data-toggle="tooltip" data-placement="top" title="${newProduct.title}">
 									<h2>${newProduct.title}</h2>
 								</div>
 								<div class="col-md-3 offset-md-1">
@@ -296,7 +302,7 @@ function onupdate(){
             div.innerHTML =`<div class="card h-100">
 						<div class="card-header bg-warning text-primary">
 							<div class="row d-flex justify-content-between align-items-center">
-								<div class="col-md-8">
+								<div class="col-md-8 data-toggle="tooltip" data-placement="top" title="${updateObj.title}"">
 									<h2>${updateObj.title}</h2>
 								</div>
 								<div class="col-md-3 offset-md-1">
