@@ -81,7 +81,7 @@ function createnewcards(arr){
 						</div>
 						<div class="card-body p-0">
 							<div class="row shadow p-3 mb-5 bg-white rounded m-0">
-								<div class="col-md-10">
+								<div class="col-md-12 descript">
 									<strong>${ele.description}</strong>
 								</div>
 							</div>
@@ -181,7 +181,7 @@ function createnewcard(newProduct,res){
 						</div>
 						<div class="card-body p-0">
 							<div class="row shadow p-3 mb-5 bg-white rounded m-0">
-								<div class="col-md-10">
+								<div class="col-md-12">
 									<strong>${newProduct.description}</strong>
 								</div>
 							</div>
@@ -306,7 +306,7 @@ function onupdate(){
 						</div>
 						<div class="card-body p-0">
 							<div class="row shadow p-3 mb-5 bg-white rounded m-0">
-								<div class="col-md-10">
+								<div class="col-md-12">
 									<strong>${updateObj.description}</strong>
 								</div>
 							</div>
@@ -357,7 +357,6 @@ function onupdate(){
 }
 
 function Onremove(id){
-    spinner.classList.remove('d-none')
     let removeId = id
     Swal.fire({
     title: "Are you sure?",
@@ -369,6 +368,7 @@ function Onremove(id){
     confirmButtonText: "Yes, delete it!"
     }).then((result) => {
     if (result.isConfirmed){
+        spinner.classList.remove('d-none')
             
         let removeUrl = `${Base_Url}/${removeId}`
 
@@ -397,26 +397,7 @@ function Onremove(id){
     }
     });
 
-
-
-
-
-
-
-
-
-
-
-
 }
-
-
-
-
-
-
-
-
 
 productform.addEventListener('submit',onsubmithandl)
 Updateproduct.addEventListener('click',onupdate)

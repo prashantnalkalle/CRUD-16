@@ -18,27 +18,27 @@
 							<form action="" id="productform">
 								<div class="form-group">
 									<label for="category" class="font-weight-bold">Category*</label>
-									<input type="text" class="form-control" id="category">
+									<input type="text" required class="form-control" id="category">
 								</div>
 								<div class="form-group">
 									<label for="title" class="font-weight-bold">Title*</label>
-									<input type="text" class="form-control" id="title">
+									<input type="text" required class="form-control" id="title">
 								</div>
 								<div class="form-group">
 									<label for="description" class="font-weight-bold">Description*</label>
-									<input type="text" class="form-control" id="description">
+									<input type="text" required class="form-control" id="description">
 								</div>
 								<div class="form-group">
 									<label for="price" class="font-weight-bold">Price*</label>
-									<input type="number" class="form-control" id="price">
+									<input type="number" required class="form-control" id="price">
 								</div>
 								<div class="form-group">
 									<label for="image" class="font-weight-bold">Image URL*</label>
-									<input type="url" class="form-control" id="image">
+									<input type="url" required class="form-control" id="image">
 								</div>
 								<div class="form-group">
 									<label for="rating" class="font-weight-bold">Rating*</label>
-									<select class="form-control" id="rating">
+									<select class="form-control" required id="rating">
 										<option value="1">1</option>
 										<option value="2">2</option>
 										<option value="3">3</option>
@@ -49,7 +49,7 @@
 								</div>
 								<div class="form-group">
 									<label for="count" class="font-weight-bold">Count*</label>
-									<input type="text" class="form-control" id="Count">
+									<input type="number" required class="form-control" id="Count">
 								</div>
 								<button class="btn btn-sm btn-block btn-outline-warning text-primary" id="Addproduct">Add Product</button>
 								<button type="button" class="d-none btn btn-sm btn-block btn-outline-success text-primary" id="Updateproduct">Update Product</button>
@@ -60,54 +60,7 @@
 				</div>
 			</div>
 			<div class="row mt-5" id="productcontainer">
-				<!-- <div class="col-md-5">
-					<div class="card">
-						<div class="card-header bg-warning text-primary">
-							<div class="row d-flex justify-content-between align-items-center">
-								<div class="col-md-8">
-									<h2>Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops</h2>
-								</div>
-								<div class="col-md-3 offset-md-1">
-									<span class="badge badge-success">5</span>
-								</div>
-							</div>
-						</div>
-						<div class="card-body p-0">
-							<div class="row shadow p-3 mb-5 bg-white rounded m-0">
-								<div class="col-md-10">
-									<strong>Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday</strong>
-								</div>
-							</div>
-							<div class="row justify-content-between mb-3">
-								<div class="col-md-8">
-									<img src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png" alt="">
-								</div>
-								<div class="col-md-4">
-									<div class="row">
-										<div class="col-md-12 text-center ">
-											<strong>Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops </strong>
-											<strong>Price</strong>
-											<div>
-												<strong>$109.95</strong>
-											</div>
-												<strong class="text-danger">Only 125 left !!</strong>
-
-											<div class="mt-3">
-												<button class="btn-sm btn-primary">ADD TO CART <i class="fa-solid fa-cart-shopping fa-2x text-warning"></i></button>
-											</div>
-											
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="card-footer bg-warning d-flex justify-content-between align-items-center">
-							<button class="btn btn-sm btn-primary" onclick="Onedit(this)">Edit</button>
-							<button class="btn btn-sm btn-danger" onclick="Onremove(this)">Remove</button>
-
-						</div>
-					</div>
-				</div> -->
+				
 			</div>
 		</div>
 		<div class="spinner d-none" id="spinner">
