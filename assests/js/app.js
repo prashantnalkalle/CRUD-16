@@ -24,7 +24,7 @@ function snackbar(msg,icon){
     swal.fire({
         title : msg,
         icon : icon,
-        timer : 3000
+        timer : 2000
     })
 }
 
@@ -257,7 +257,10 @@ function Onedit(id){
 
             Addproduct.classList.add('d-none')
             Updateproduct.classList.remove('d-none')
-
+            productform.scrollIntoView({
+                behavior:'smooth',
+                block :'start'
+            })
 
         }
 
@@ -351,6 +354,16 @@ function onupdate(){
             Updateproduct.classList.add('d-none')
             snackbar(`The  Product with id ${updateId} is Updated Successfully!!`,'success')
 
+            div.scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+            });
+
+            div.classList.add('highlight');
+
+            setTimeout(() => {
+                div.classList.remove('highlight');
+            }, 4000);
 
 
         }
